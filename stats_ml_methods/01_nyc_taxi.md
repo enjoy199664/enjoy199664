@@ -1,0 +1,35 @@
+# nyc 택시 (택시 소요 시간 예측) - 사용 기법
+
+- PCA
+- 엘보우 기법 (inertia)
+- 실루엣 점수
+- MiniBatch KMeans
+- StandardScaler
+- 하버시안 거리
+- 피어슨 상관관계
+- Cramer's V
+- Welch ANOVA
+- Kruskal-Wallis 검정
+- Welch t 검정
+- Levene 검정
+- Hedges' g
+- folium (공간분석)
+- IQR 이상치 탐지
+- 학습/검증 RMSE 비교
+- KFold
+- Ordinal Encoding
+- One-hot Encoding
+- Gradient Boosting
+- Random Forest
+- XGBoost
+- LightGBM
+- Stacking (메타모델 Ridge)
+- RMSE
+- MAPE
+- SHAP
+- 잔차 분석
+- TabNet
+- Adam 옵티마이저
+- StepLR 스케줄러
+- Optuna 튜닝
+- Bar plot / Box plot / Histogram
